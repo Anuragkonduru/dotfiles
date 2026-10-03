@@ -1,3 +1,26 @@
+
+[[ $- != *i* ]] && return
+
+# All the default Omarchy aliases and functions
+# (don't mess with these directly, just overwrite them here!)
+# /etc/omarchy.conf is written by omarchy-dev-link. When absent, force the
+# package default instead of preserving a stale inherited dev-link value before
+# we decide which rc file to source.
+if [[ -f /etc/omarchy.conf ]]; then
+  source /etc/omarchy.conf
+  export OMARCHY_PATH="${OMARCHY_PATH:-/usr/share/omarchy}"
+else
+  export OMARCHY_PATH=/usr/share/omarchy
+fi
+source "$OMARCHY_PATH/default/bash/rc"
+
+# Add your own exports, aliases, and functions here.
+#
+# Make an alias for invoking commands you use constantly
+# alias p='python'
+
+# Run fastfetch on shell initialization
+#fastfetch
 #!/bin/bash
 iatest=$(expr index "$-" i)
 export PATH="$PATH:/usr/sbin"/sbin"xport PATH="$PATH:/usr/sbin"/sbin"
@@ -7,7 +30,7 @@ alias sysupdatey="sudo pacman -Syyu --noconfirm"
 alias sysupdate="sudo pacman -Syyu "
 alias cl="clear"
 alias speed="speedtest-cli --simple"
-alias mounta="sudo mount /dev/sda1 /media/Anurag"
+alias mounta="sudo mount -t ntfs-3g /dev/sda1 /media/Anurag"
 alias umounta="sudo umount -R /media/Anurag"
 alias trash="trash --verbose"
 alias cdg="cd ~/Documents/GitHub"
@@ -25,6 +48,10 @@ alias linutil="curl -fsSL https://christitus.com/linux | sh"
 alias grubu="sudo grub-mkconfig -o /boot/grub/grub.cfg"
 alias xopen="env -u WAYLAND_DISPLAY"
 alias eartag="flatpak run app.drey.EarTag"
+alias addl="sh $HOME/add_lyrics.sh"
+alias subtitle="$HOME/.scripts/subtitle.sh"
+alias subselect="$HOME/.scripts/subtitle_select.sh"
+alias syncm="rclone copy /home/anu/Downloads/Torentz/Music/ gdrive:Music --progress"
 
 
 #alias note="nvim /home/anu/Documents/GitHub/Obsidian-Notes/dailynotes/$(date -u +%d_%m_%Y).md"
@@ -831,6 +858,17 @@ subsall() {
 }
 
 
+curr() {
+  kitty @ launch --type=tab --cwd $HOME/Documents/GitHub/dashboard-host --title "dashboard-host" bash -c "npm run start; exec bash"
+  kitty @ launch --type=tab --cwd $HOME/Documents/GitHub/health-tracker --title "health-tracker" bash -c "npm run start; exec bash"
+  kitty @ launch --type=tab --cwd $HOME/Documents/GitHub/expense-tracker --title "expense-tracker" bash -c "npm run start; exec bash"
+
+#  kitty --directory $HOME/Documents/GitHub/health-tracker --title "health-tracker" bash -c "nvim ."
+#  code $HOME/Documents/GitHub/dashboard-host
+  code $HOME/Documents/GitHub/health-tracker
+#  code $HOME/Documents/GitHub/expense-tracker
+}
+
 export MANPAGER='nvim +Man!'
 
 # Load Angular CLI autocompletion.
@@ -846,3 +884,4 @@ alias music='tmux new-session -s $$ "tmux source-file ~/.config/ncmpcpp/tsession
 _trap_exit() { tmux kill-session -t $$; }
 
 PATH=~/.console-ninja/.bin:$PATH
+export PATH="$HOME/.local/bin:$PATH"

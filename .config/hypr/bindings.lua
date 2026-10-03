@@ -46,6 +46,9 @@ o.bind("SUPER + CTRL + C", "Clipboard manager", "omarchy-shell shell toggle omar
 o.bind("SUPER + X", "Logout Menu", "omarchy-menu toggle system")
 o.bind("SUPER + E", "Files", "Thunar")
 o.bind("SUPER + M", "Files", "foot -e rmpc")
+o.bind("SUPER + ALT + DOWN", "Toggle Mpd", "mpc toggle")
+o.bind("SUPER + ALT + RIGHT", "Mpd Next Track", "mpc next")
+o.bind("SUPER + ALT + LEFT", "Mpd Previous Track", "mpc prev")
 
 
 for workspace = 1, 10 do
@@ -55,3 +58,8 @@ for workspace = 1, 10 do
   o.bind("ALT + " .. key, "Move window to workspace " .. workspace, hl.dsp.window.move({ workspace = tostring(workspace) }))
   o.bind("SUPER + SHIFT + " .. key, "Move window silently to workspace " .. workspace, hl.dsp.window.move({ workspace = tostring(workspace), follow = false }))
 end
+
+-- Per-monitor workspaces: SUPER+N acts on the focused monitor.
+-- Added by the Per-monitor Workspaces bar widget. pcall so that removing
+-- the plugin costs these bindings rather than everything below this line.
+pcall(dofile, os.getenv("HOME") .. "/.config/omarchy/plugins/mmsbrggr.per-monitor-workspaces/hypr/init.lua")

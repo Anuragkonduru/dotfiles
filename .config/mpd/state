@@ -1,10 +1,10 @@
-sw_volume: 71
+sw_volume: 82
 audio_device_state:1:pulseaudio
 audio_device_state:1:Visualizer
-state: pause
-current: 10
-time: 20.758
-random: 1
+state: play
+current: 5
+time: 120.286
+random: 0
 repeat: 0
 single: 0
 consume: 0
@@ -13,103 +13,20 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:Tamil/3 - Why This Kolaveri Di The Soup of Love.flac
-1:Tamil/Devi Sriprasad - Nenjam Enum.flac
-2:Tamil/Sai Abhyankkar - Aasa Kooda (From  Think Indie ).flac
-3:Tamil/Sushin Shyam - Illuminati.flac
-4:Tamil/Siddhu Kumar - Adipoli (From  Think Originals ).flac
-5:Tamil/Kapil Kapilan - Adiye.flac
-6:Tamil/Anirudh Ravichander - Bae (From _Don_).flac
-7:Tamil/Sai Abhyankkar - Jaalakaari.flac
-8:Tamil/Anirudh Ravichander - Arabic Kuthu - Halamithi Habibo.flac
-9:Tamil/Anirudh Ravichander - Beast Mode.flac
-10:Tamil/A.R. Rahman - Unakaga.flac
-11:Tamil/Dhvani Kailas - Unakku Thaan.flac
-12:Tamil/Coolie Disco.flac
-13:Tamil/Anirudh Ravichander - Chikitu.flac
-14:Tamil/Anirudh Ravichander - Monica.flac
-15:Tamil/Anirudh Ravichander - Powerhouse.flac
-16:Tamil/Rise Of Dragon.flac
-17:Tamil/Vazhithunaiye.flac
-18:Tamil/Sai Abhyankkar - Nallaru Po.flac
-19:Tamil/Sai Abhyankkar - Oorum Blood.flac
-20:Tamil/Sai Abhyankkar - Oorum Blood Unplugged.flac
-21:Tamil/Anirudh Ravichander - Hayyoda (From  Jawan ).flac
-22:Tamil/Shankar Mahadevan - Uppu Karuvaadu ( From Mudhalvan ).flac
-23:Tamil/Anirudh Ravichander - Kadharalz.flac
-24:Tamil/Ishq - Parayuvaan.flac
-25:Tamil/Anirudh Ravichander - Kaavaalaa.flac
-26:Tamil/Anirudh Ravichander - Hukum - Thalaivar Alappara.flac
-27:Tamil/Santhosh - Sidila Bharava.flac
-28:Tamil/Santhosh - Dheera Dheera.flac
-29:Tamil/Harris Jayaraj - Hey Amigo.flac
-30:Tamil/Anirudh Ravichander - Two Two Two.flac
-31:Tamil/Anirudh Ravichander - Dippam Dappam.flac
-32:Tamil/Vijay Antony - Naakka Mukka.flac
-33:Tamil/Sai Abhyankkar - Katchi Sera (From  Think Indie ).flac
-34:Tamil/Anirudh Ravichander - Selfie Pulla.flac
-35:Tamil/Anirudh Ravichander - Aathi.flac
-36:Tamil/Anirudh Ravichander - Kaththi Theme (Instrumental).flac
-37:Tamil/Ravi Basrur - Rocky Walks Up The Stairs.flac
-38:Tamil/Varun Ramachandra - Katheyonda Helide.flac
-39:Tamil/B. Ajaneesh Loknath - Thirboki Jeevana.flac
-40:Tamil/Vijay Prakash - Belageddu.flac
-41:Tamil/Shreya Ghoshal - Neenire Saniha.flac
-42:Tamil/Chintan Vikas - Last Benchu Party.flac
-43:Tamil/Vidya Vox - Be Free.flac
-44:Tamil/Anirudh Ravichander - Naa Ready.flac
-45:Tamil/Anirudh Ravichander - Anbenum.flac
-46:Tamil/Anirudh Ravichander - Badass.flac
-47:Tamil/Santhosh Narayanan - Evanda Enakku Custody.flac
-48:Tamil/Santhosh Narayanan - Naan Naan.flac
-49:Tamil/Anirudh Ravichander - JD Intro (Background Score).flac
-50:Tamil/Anirudh Ravichander - Master the Blaster (Background Score).flac
-51:Tamil/Master - Vaathi Coming.flac
-52:Tamil/Master - Kutti Story.flac
-53:Tamil/Master - Beat of Master (Instrumental).flac
-54:Tamil/Anirudh Ravichander - Vaathi Raid.flac
-55:Tamil/Govind Vasantha - Yaaro Ivan Yaaro.flac
-56:Tamil/Darbuka Siva - Mudhal Nee Mudivum Nee Title Track.flac
-57:Tamil/Anirudh Ravichander - Thangamey.flac
-58:Tamil/Naanum Rowdy Dhaan - Neeyum Naanum.flac
-59:Tamil/Naanum Rowdy Dhaan - Naanum Rowdy Dhaan.flac
-60:Tamil/Naanum Rowdy Dhaan - Yennai Maatrum Kadhale.flac
-61:Tamil/Naanum Rowdy Dhaan - Kannaana_Kanne.flac
-62:Tamil/Anirudh Ravichander - Varavaa Varavaa.flac
-63:Tamil/Hiphop Tamizha - Single Pasanga.flac
-64:Tamil/Anirudh Ravichander - Ordinary Person (From  Leo ).flac
-65:Tamil/A.R. Rahman - Nee Singam Dhan.flac
-66:Tamil/Sai Abhyankkar - Pavazha Malli (From  Think Indie ).flac
-67:Tamil/Anirudh Ravichander - Marana Mass (From _Petta_).flac
-68:Tamil/Shabareesh Varma - Ithu Puthan Kaalam.flac
-69:Tamil/Vineeth Sreenivasan - Aluva Puzha.flac
-70:Tamil/Shabareesh Varma - Pathivaayi Njan.flac
-71:Tamil/Vijay Yesudas - Malare.flac
-72:Tamil/Renjith Govind - Chinna Chinna.flac
-73:Tamil/Shabareesh Varma - Kaalam Kettu Poyi.flac
-74:Tamil/Shabareesh Varma - Scene Contra.flac
-75:Tamil/Anirudh Ravichander - Rockaankuthu.flac
-76:Tamil/Anirudh Ravichander - Private Party (From _Don_).flac
-77:Tamil/A.R. Rahman - Adangaatha Asuran.flac
-78:Tamil/Sapta Sagaradaache Ello Side A Title Track.flac
-79:Tamil/Sketch - Vaanam Thoorammalae.flac
-80:Tamil/Anirudh Ravichander - Sodakku.flac
-81:Tamil/G.V. Prakash Kumar - Eena Meena Teeka.flac
-82:Tamil/G.V. Prakash Kumar - Chella Kutti.flac
-83:Tamil/G.V. Prakash Kumar - Dub Theri Step.flac
-84:Tamil/Thiruchitrambalam - Thenmozhi.flac
-85:Tamil/Harris Jayaraj - Unakkul Naane.flac
-86:Tamil/G. V. Prakash Kumar - Vaa Vaathi (From Vaathi).flac
-87:Tamil/D. Imman - Paakaadhae Paakaadhae.flac
-88:Tamil/Anirudh Ravichander - Manasilaayo.flac
-89:Tamil/Anirudh Ravichander - Hunter Vantaar.flac
-90:Tamil/Paal Dabba - Vibe.flac
-91:Tamil/Anirudh Ravichander - Pathala Pathala.flac
-92:Tamil/Anirudh Ravichander - Vikram (Title Track).flac
-93:Tamil/Anirudh Ravichander - Wasted.flac
-94:Tamil/Anirudh Ravichander - Once Upon a Time.flac
-95:Tamil/Sid Sriram - Kannaana Kanney.flac
-96:Tamil/Anirudh Ravichander - Surviva (feat. Yogi B   Mali).flac
-97:Tamil/Sai Abhyankkar - Vizhi Veekura (From  Think Indie ).flac
-98:Tamil/Sreejith - Saachin - Nenjodu Cherthu.flac
+0:English/09 - Blinding Lights.flac
+1:English/11 - Save Your Tears.flac
+2:English/The Weeknd - In Your Eyes.flac
+3:English/05 - The Hills.flac
+4:English/07 - Can't Feel My Face.flac
+5:English/The Weeknd - Baptized In Fear.flac
+6:English/The Weeknd - Open Hearts.flac
+7:English/The Weeknd - Take Me Back To LA.flac
+8:English/Ariana Grande - Love Me Harder.flac
+9:English/The Weeknd - You Right.flac
+10:English/01 - Starboy.flac
+11:English/03 - False Alarm.flac
+12:English/17 - Die For You.flac
+13:English/The Weeknd - Secrets.flac
+14:English/The Weeknd - I Feel It Coming.flac
+15:English/The Weeknd - Take My Breath (Single Version).flac
 playlist_end
