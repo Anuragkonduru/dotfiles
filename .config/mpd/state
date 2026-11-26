@@ -1,10 +1,10 @@
-sw_volume: 82
+sw_volume: 44
 audio_device_state:1:pulseaudio
 audio_device_state:1:Visualizer
-state: play
-current: 5
-time: 120.286
-random: 0
+state: pause
+current: 638
+time: 0.638
+random: 1
 repeat: 0
 single: 0
 consume: 0
@@ -13,20 +13,812 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:English/09 - Blinding Lights.flac
-1:English/11 - Save Your Tears.flac
-2:English/The Weeknd - In Your Eyes.flac
-3:English/05 - The Hills.flac
-4:English/07 - Can't Feel My Face.flac
-5:English/The Weeknd - Baptized In Fear.flac
-6:English/The Weeknd - Open Hearts.flac
-7:English/The Weeknd - Take Me Back To LA.flac
-8:English/Ariana Grande - Love Me Harder.flac
-9:English/The Weeknd - You Right.flac
-10:English/01 - Starboy.flac
-11:English/03 - False Alarm.flac
-12:English/17 - Die For You.flac
-13:English/The Weeknd - Secrets.flac
-14:English/The Weeknd - I Feel It Coming.flac
-15:English/The Weeknd - Take My Breath (Single Version).flac
+0:Telugu/Belly Raj - Konte Chooputho.flac
+1:Telugu/02 - Anirudh Ravichander - Baitikochi Choosthey.flac
+2:Telugu/04 - Anirudh Ravichander - Gaali vaaluga.flac
+3:Telugu/Haricharan - Oorikey Ala.flac
+4:Telugu/Chinmayi Sripada - Oye Meghamla.flac
+5:Telugu/Naresh Iyer - Jare Jare.flac
+6:Telugu/Ranjith - Aadara.flac
+7:Telugu/Rahul Nambiar - Andamaina.flac
+8:Telugu/Suchit Suresan - Kallumoosi.flac
+9:Telugu/02 Yuvakula.flac
+10:Telugu/03 Eyi Raja.flac
+11:Telugu/04 Nijamena.flac
+12:Telugu/05 Vachadura.flac
+13:Telugu/06 Oopirage.flac
+14:Telugu/07 Chinnadho.flac
+15:Telugu/A.R. Rahman - Aye Amaayika.flac
+16:Telugu/A.R. Rahman - Manase Theeyaga.flac
+17:Telugu/A.R. Rahman - Yedho Adaganaa.flac
+18:Telugu/A.R. Rahman - Maayedho Cheyyava.flac
+19:Telugu/A.R. Rahman - Mental Madhilo.flac
+20:Telugu/Jangi Reddy - Aaya Sher (From  The Paradise ).flac
+21:Telugu/01 - Chikiri Chikiri (From _Peddi_)[Telugu].flac
+22:Telugu/Karthik - Nee Maatalo.flac
+23:Telugu/Chitra - Ninna Len.flac
+24:Telugu/Anirudh Ravichander - 23 Theme (From  AA23 ).flac
+25:Telugu/01 - Mallika Gandha (From _Telusu Kada_).flac
+26:Telugu/01. Emaindhi Eevela.flac
+27:Telugu/02. Cheli Chamaku.flac
+28:Telugu/03. Allantha Doorala.flac
+29:Telugu/04. Naa Manasuki.flac
+30:Telugu/06. Manasa Mannichamma.flac
+31:Telugu/Sid Sriram - Prema Velluva.flac
+32:Telugu/Anirudh Ravichander - Thanu.flac
+33:Telugu/06.Paadavaa Theeyagaa.flac
+34:Telugu/05.Paataku Praanam.flac
+35:Telugu/02.O Prema.flac
+36:Telugu/01.Sportive Boys Spicy Girls.flac
+37:Telugu/01 - Firestorm.flac
+38:Telugu/02 - Suvvi Suvvi.flac
+39:Telugu/03 - Guns N' Roses.flac
+40:Telugu/07 - Kiss Kiss Bang Bang.flac
+41:Telugu/04 - Trance of Omi.flac
+42:Telugu/05 - Hungry Cheetah.flac
+43:Telugu/Anurag Kulkarni - Entha Chithram.flac
+44:Telugu/01 - Vibe Undi.flac
+45:Telugu/Mani Sharma - Home Coming.flac
+46:Telugu/04 - Narendra, Maneesha - Saturday Night Fever.flac
+47:Telugu/03 - Haricharan, Padmalatha, Malavika (US) - Chali Gaali Chuudduu.flac
+48:Telugu/01 - Karthik, Pranavi - Gusagusalade.flac
+49:Telugu/01 - Rahul Sipligunj - OMG Daddy.flac
+50:Telugu/02 - Sid Sriram - Samajavaragamana.flac
+51:Telugu/03 - Armaan Malik - Butta Bomma.flac
+52:Telugu/04 - Sri Krishna ,Priya Sisters - Ala Vaikunthapurramuloo.flac
+53:Telugu/05 - Anurag Kulkarni, Mangli - Ramuloo Ramulaa.flac
+54:Telugu/06 - Sooranna, Saketh Komanduri - Sittharala Sirapadu.flac
+55:Telugu/Thaman S - Sarkaru Raa.flac
+56:Telugu/Sid Sriram - Arerey Manasa.flac
+57:Telugu/Sid Sriram - Okey Oka Lokam.flac
+58:Telugu/03 - Karthik - Sameera.flac
+59:Telugu/01 - Ranjith - EK Nirajnan.flac
+60:Telugu/02 - Hemachandra, Geetha Madhuri - Gundello.flac
+61:Telugu/01 - Hridayam Lopala.flac
+62:Telugu/02 - Ragile Ragile.flac
+63:Telugu/03 - Anna Antene.flac
+64:Telugu/05 -  Udit Narayan, Soumya - Gichhi Gichhi.flac
+65:Telugu/Devi Sri Prasad - Viral Vayyari (From  Junior ).flac
+66:Telugu/Harris Jayaraj - Neekem Kaavaalo Cheppu.flac
+67:Telugu/Vijai Bulganin - Koyila.flac
+68:Telugu/04 - SP Charan, Shreya Ghoshal - Yem Chesavo Na Manasu.flac
+69:Telugu/07 - Hariharan, Swarnalatha - Thongi Thongi.flac
+70:Telugu/01 - SP Balu, Shreya Ghoshal - Chinnanati Chelikadey.flac
+71:Telugu/Daripontothundu (DJ Song).flac
+72:Telugu/Komaram Puli - 05-  Dochey .flac
+73:Telugu/02. Ullaasam.flac
+74:Telugu/Yuvanshankar Raja - Chuttesai Chuttesai.flac
+75:Telugu/Yuvanshankar Raja - Arere Vaanaa.flac
+76:Telugu/Yuvanshankar Raja - Chiru Chiru.flac
+77:Telugu/Yuvanshankar Raja - Nee Yadalo Naaku.flac
+78:Telugu/Yuvanshankar Raja - Mandaara Poovalle.flac
+79:Telugu/01 - Malleeswarive - Jessi Gift.wav
+80:Telugu/02 - Noonoogu Meesalodu.flac
+81:Telugu/03 - Naachore.flac
+82:Telugu/05 - Nuv Muttukunte.flac
+83:Telugu/01 - Rubber Gajulu.flac
+84:Telugu/09 - Young Yama.flac
+85:Telugu/04 - Muralidhar, Suchitra - Ippatikinka.flac
+86:Telugu/05 - Kunal Ganjawala - Jagadame.flac
+87:Telugu/06 - Karthik, Mahalakshmi - Choododdu.flac
+88:Telugu/01 - Naveen - Devuda.flac
+89:Telugu/02 - Ranjith, Suchitra - Dole Dole.flac
+90:Telugu/03 - Nihal - Gala Gala.flac
+91:Telugu/01 - Nivas - By By By Cheepei....flac
+92:Telugu/04 Eedo Rakam Aado Rakam.flac
+93:Telugu/01 Okati Rendu Moodu.flac
+94:Telugu/02 Paduchu Bangarama.flac
+95:Telugu/04 Ammamma Nee Meesam.flac
+96:Telugu/06 Kodikoora Chillugaari.flac
+97:Telugu/Sid Sriram - Nijame Ne Chebutunna.flac
+98:Telugu/Ram Miriyala - Mawa Bro (From  Das Ka Dhamki ).flac
+99:Telugu/Nannaku Prematho From Nannaku Prematho.flac
+100:Telugu/Lipsika - Ra Ra Reddy I m Ready.flac
+101:Telugu/Anirudh Ravichander - Hridayam Lopala (From  Kingdom ).flac
+102:Telugu/Anirudh Ravichander - Emannavoo.flac
+103:Telugu/Ram Miryala - Puttene Prema (From Gully Rowdy).flac
+104:Telugu/Bharatt Saurabh - Vellake.flac
+105:Telugu/Sid Sriram - Ee Maya Peremito.flac
+106:Telugu/Sid Sriram - Kalalu Chusina.flac
+107:Telugu/Arijit Singh - Anuvanuvuu (From  Om Bheem Bush ).flac
+108:Telugu/Anup Rubens - Nuvvante Naaku.flac
+109:Telugu/Anup Rubens - Chupinchandey.flac
+110:Telugu/Anirudh Ravichander - Gundellonaa.flac
+111:Telugu/Anup Rubens - Gunde Jaari Gallanthayinde.flac
+112:Telugu/Achu Rajamani - Oh Godu Nuvvu.flac
+113:Telugu/Anurag Kulkarni - Samayama.flac
+114:Telugu/Geetha Madhuri - Chedhu Nijam.flac
+115:Telugu/Dhruv Vikram - Odiyamma.flac
+116:Telugu/G.V. Prakash Kumar - Adhi Dha Surprisu.flac
+117:Telugu/03. Karthik - Priya Mithunam.flac
+118:Telugu/01. Premalo (From Court).flac
+119:Telugu/01 - Poyiraa Mama.flac
+120:Telugu/01 - Maa Telugu Thalliki - Sri Tangutoori Suryakumari.wav
+121:Telugu/02 - Aunana Kaadana - Naresh Iyer, Shweta Pandit.wav
+122:Telugu/03 - Vandemataram - Nakesh Aziz.wav
+123:Telugu/Sye Andre Naanu.flac
+124:Telugu/Krishnam Vande Jagadgurum.flac
+125:Telugu/02 - Ninnila.wav
+126:Telugu/04 - Allasani Vaari.wav
+127:Telugu/03 - Sai Charan - Bellam Sreedevi.flac
+128:Telugu/04 - Krishna Chaitanya - Chalo Chalo.flac
+129:Telugu/05 - Revanth, Chitra - Andam Hindolam (Remix).flac
+130:Telugu/01 - Jaspreet Jasz, Divija Kartheek - Taxi Vaala.flac
+131:Telugu/03. Raccha Rambola.flac
+132:Telugu/04. Gusa Gusa.flac
+133:Telugu/05. Kaatuka Kallu.flac
+134:Telugu/04 - Shreya Ghoshal - Sogasu Chooda Tharama.flac
+135:Telugu/05 - Karthik, Karunya, Harini, Malathi - Orugalluke Pilla.flac
+136:Telugu/06 - K.K. - Go Go Go Adhigo.flac
+137:Telugu/02 - Bujjamma.flac
+138:Telugu/03 - A R Rahman, Suzanne, Kash N Krissy - Inumulo O Hridayam....flac
+139:Telugu/05 - Hariharan, Sadhana Sargam - Harima Harima....flac
+140:Telugu/06 - Javed Ali, Chinmayi - Kilimanjaro....flac
+141:Telugu/02 - Vijay Prakash, Shreya Ghoshal - Neelo Valapu....flac
+142:Telugu/02 - Jabilli - Ranjith.wav
+143:Telugu/03 - O Lailaa - Jr. NTR, Rahul.wav
+144:Telugu/05 - Kurrayeedu - Shankar Mahadevan, Suchitra.wav
+145:Telugu/06 - Idhi Ranarangam - Ranjith, Rahul, Naveen.wav
+146:Telugu/01 - Vijay Yesudas - Evare....flac
+147:Telugu/05 - Haricharan - Bang Bang....flac
+148:Telugu/02 - SP Balu, KS Chitra - Muvvala Navvakala.flac
+149:Telugu/04 - KS chitra - Evaro Choodali.flac
+150:Telugu/01 - Ee Babu Gariki.flac
+151:Telugu/02 - Cheppaalanundhi - S. P. Charan, Kalpana.wav
+152:Telugu/06 Eruvaka.flac
+153:Telugu/02 Magadheera.flac
+154:Telugu/03 Utti Meeda Koodu.flac
+155:Telugu/04 Andala Rakshasive.flac
+156:Telugu/01 Nelluri Nerajaana.flac
+157:Telugu/01. Anirudh Ravichander - Adhento Gaani Vunnapaatuga.flac
+158:Telugu/03. Anirudh Ravichander - Padhe Padhe.flac
+159:Telugu/01 - Anup Rubens, Aphons Joseph - Ee Chinni Life.flac
+160:Telugu/04 - S.P. Charan, Divya - Oka Laila Kosam.flac
+161:Telugu/Ninnu Kori - 01 - Unnattundi Gunde.wav
+162:Telugu/Ninnu Kori - 02 - Adiga Adiga.wav
+163:Telugu/Ninnu Kori - 03 - Once Upon A Time.wav
+164:Telugu/Ninnu Kori - 04 - Hey Badhulu Cheppave.wav
+165:Telugu/05 - Shankar Mahadevan - Andanike.flac
+166:Telugu/06 - SP Balu, Anuradha Sreeram - Bhama Bhama.flac
+167:Telugu/01 - SP Charan, Harini - Yekkada Yekkada.flac
+168:Telugu/02 - Udit Narayan - Bangaru Kalla.flac
+169:Telugu/03 - KS Chitra - Cheppamma Cheppamma.flac
+170:Telugu/07 - Gopika Poornima - Aggipulla Lanti....flac
+171:Telugu/08 - Karthik - Badulu Tochani....flac
+172:Telugu/09 - Baba Sehgal, Murali - Light Theesko....flac
+173:Telugu/02 - Shreya Ghoshal - Chali Chaliga....flac
+174:Telugu/03 - Malikarjun - Ningi Jaaripadda...flac
+175:Telugu/04 - MLR Karthikeyan, Anitha Karthikeyan - Dol Dol Dol Bhaje....flac
+176:Telugu/06 - Sagar - Akasham Baddalaina....flac
+177:Telugu/01 - Tippu - Rao Gari Abbai....flac
+178:Telugu/01. Sid Sriram - Manasa Manasa.flac
+179:Telugu/04. Sid Sriram - Leharaayi.flac
+180:Telugu/05. Zia Ul Haq - Chitti Adugu.flac
+181:Telugu/01 - Yazin Nizar - Naalo Chilipi Kala.flac
+182:Telugu/06 - Kushi Murali - Aaduvari Matalaku.flac
+183:Telugu/02 - Udit Narayan & Kavita Krishnamurthy - Ammaye Sannaga.flac
+184:Telugu/03 - Harini & Srinivas - Cheliya Cheliya.flac
+185:Telugu/04 - Devan Ekambaram & Kalpana - Premante.flac
+186:Telugu/05 - Mano & Swarnalatha - Holi Holi.flac
+187:Telugu/01 - KK - Ye Mera Jaha.flac
+188:Telugu/02 - Karthik - Nijanga Nenena.flac
+189:Telugu/06 - SP Balu - Nee Prashnalu.flac
+190:Telugu/Konchem Ishtam Konchem Kashtam - 01 - Egire Egire.wav
+191:Telugu/Konchem Ishtam Konchem Kashtam - 02 - Aanandama.wav
+192:Telugu/Konchem Ishtam Konchem Kashtam - 04 - Konchem Ishtam.wav
+193:Telugu/Konchem Ishtam Konchem Kashtam - 05 - Evade Subramanyam.wav
+194:Telugu/Konchem Ishtam Konchem Kashtam - 06 - Antha Siddanga.wav
+195:Telugu/Konchem Ishtam Konchem Kashtam - 07 - Enduku Chentaki.wav
+196:Telugu/Konchem Ishtam Konchem Kashtam - 08 - Panchirey.wav
+197:Telugu/01. Mummy Mummy.flac
+198:Telugu/Kantri - 01 - 123 Nenoka Kantri.wav
+199:Telugu/Kantri - 02 - Ammaho.wav
+200:Telugu/Kantri - 03 - Vayassunami.wav
+201:Telugu/Kantri - 04 - I Go Crazy.wav
+202:Telugu/01 - Abhay Jodhpurkar, Shreya Ghoshal - Itu Itu Ani Chitikelu Evvarivo....wav
+203:Telugu/Journey - 01 - Govinda.wav
+204:Telugu/Journey - 03 - Meghamaa.wav
+205:Telugu/Journey - 04 - Nee Pere Theliyadhuga.wav
+206:Telugu/07 - Evvariki - Rahul Vaidhya, Ujjaini Mukerji.wav
+207:Telugu/06 - R.P. Patnaik, Usha - Priyathama.flac
+208:Telugu/08 - Usha - Endhuko.flac
+209:Telugu/10 - R.P. Patnaik, Usha - Ranu Ranu.flac
+210:Telugu/03 - R.P. Patnaik - Endhuko.flac
+211:Telugu/04 - R.P. Patnaik, Usha - Evvaru Emanna.flac
+212:Telugu/05 - KK , Mahalakshmi - Dai Dama Damma.flac
+213:Telugu/06 - Karthik, Usha - Ayyo Ayyo Ayyayyo.flac
+214:Telugu/02 - SP Balu, Kalpana - Ammadu Appachi.flac
+215:Telugu/03 - Udit Narayan, Chitra - Radhe Govinda.flac
+216:Telugu/04 - SP Balu, Mallikarjuna - Ghallu Ghallu.flac
+217:Telugu/01 - Hariharan, Shankar Mahadevan - Bham Bham Bole.flac
+218:Telugu/02. Choopultho.flac
+219:Telugu/03. Ee Roje Thelisindi.flac
+220:Telugu/04. Cheliya Cheliya.flac
+221:Telugu/01. Le Letha Navula.flac
+222:Telugu/02 - Gulabi Kallu Rendu Mullu - Javed Ali.wav
+223:Telugu/03 - Ra Rakumara - Chinmayi Sripaada.wav
+224:Telugu/04 - Prathichota Nake Swagatham - Ranjith.wav
+225:Telugu/05 - Bavagari Choope - Ranjith, Vijay Yesudas, Sumuki.wav
+226:Telugu/01 - Neeli Rangu Cheeralona - Hariharan.wav
+227:Telugu/04 - Vijay Devarakonda - What The F....flac
+228:Telugu/01 - Sid Sriram - Inkem.. Inkem....flac
+229:Telugu/02 - Chinmayi - Yenti.. Yenti....flac
+230:Telugu/03 - Sid Sriram - Vachindamma....flac
+231:Telugu/Anirudh Ravichander - Ninnu Chuse Anandamlo.flac
+232:Telugu/Anirudh Ravichander - Ra Ra (Roar of the Revengers).flac
+233:Telugu/Anirudh Ravichander - Hoyna Hoyna.flac
+234:Telugu/Anirudh Ravichander - Gangu Leader.flac
+235:Telugu/01 - Arman Malik - Hello.flac
+236:Telugu/02 - Colorful Chilaka... - Narendra.flac
+237:Telugu/01 - Hulala... - Sweekar Agasthi, Silvia Anisha.flac
+238:Telugu/04 - Ranjith, Mahalakshmi - Chandamama.flac
+239:Telugu/05 - SP Balu, Chitra - Neetho Cheppanaa.flac
+240:Telugu/06 - Karthik, Kavitha Subramanyam - Pilichina.flac
+241:Telugu/01 - Viswa - Adaraku.flac
+242:Telugu/02 - Shreya Ghoshal - Pillagaali.flac
+243:Telugu/03 - KK, Sunitha - Avunu Nijam.flac
+244:Telugu/Motta Modatisari.flac
+245:Telugu/Hello Hello.flac
+246:Telugu/Bale Bale.flac
+247:Telugu/How How.flac
+248:Telugu/02 Bugge Bangarama.flac
+249:Telugu/06 Mukkupai Muddupettu.flac
+250:Telugu/01 - Ninne - Chakri, Kousalya.wav
+251:Telugu/02 - Gili - Devan Ekambaram, Andrea.wav
+252:Telugu/03 - Satte - Ranjith.wav
+253:Telugu/04 - Gola - Raghu Kunche, Kousalya.wav
+254:Telugu/05 - Manasuley - Chakri, Kousalya.wav
+255:Telugu/06 - Attaantode - Ravi Varma, Suchitra.wav
+256:Telugu/Devadas - 01 - Vaaru Veeru.wav
+257:Telugu/Devadas - 02 - Chettu Kinda Doctoru.wav
+258:Telugu/01. Bangaram.flac
+259:Telugu/02. Kshaminchu.flac
+260:Telugu/04. Adigi Adagaleka.flac
+261:Telugu/06. Thelusa.flac
+262:Telugu/07. Oka Nestham.flac
+263:Telugu/1. Dhruva Dhruva.wav
+264:Telugu/2. Choosa Choosa.wav
+265:Telugu/Dookudu - 02 - Guruvaaram.wav
+266:Telugu/Dookudu - 03 - Chulbuli Chulbuli.wav
+267:Telugu/Dookudu - 04 - Poovai Poovai.wav
+268:Telugu/Dookudu - 05 - Dethadi Dethadi.wav
+269:Telugu/06 - Unni Krishnan, Shweta Mohan, Chinmayi - Nemali....flac
+270:Telugu/01 - Aalap Raju, Prashanthini, Sricharan, Emcee Jesz - Enduko Emo....flac
+271:Telugu/02 - Tippu, Krish, Haricharan, Sayanora Philip - Gala Gala....flac
+272:Telugu/03 - Sriram Parthasarathy, Bombay Jayashree - Ee Manchullo....flac
+273:Telugu/05 - Naresh Iyer - Masthishkamlo....flac
+274:Telugu/04 - Block Buster... - Shreya Ghoshal, Nakash Aziz, Simha, Sri Krishna, Deepu.flac
+275:Telugu/05 - Telusaa Telusaa... - Zubin Nautiyal, Sammeera Bharadwaj.flac
+276:Telugu/06 - Sarrainodu... - Hard Kaur, Brijesh Shadilya, Sonu Kakkar.flac
+277:Telugu/01 - Athiloka Sundari... - Vishal Dadlani, Karthik.flac
+278:Telugu/02 - You are my MLA... - Dhanunjay.flac
+279:Telugu/03 - Private Party... - M C Vickey, Manasi M M.flac
+280:Telugu/04. Sid Sriram - Emo Emo.m4a
+281:Telugu/01 - Raja Hasan - Chinnadana Nee Kosam.flac
+282:Telugu/Arijit Singh - Aa Seetadevi Navvula.flac
+283:Telugu/Ram Miryala - Puttene Prema.flac
+284:Telugu/Jakes Bejoy - Bhaga Bhaga.flac
+285:Telugu/Jakes Bejoy - Shiva Thandavame (Trailer Theme).flac
+286:Telugu/Anirudh Ravichander - Red Sea (From  Devara Part 1 ).flac
+287:Telugu/Jakes Bejoy - Veta Vinodham.flac
+288:Telugu/Vishal Chandrashekhar - Inthandham.flac
+289:Telugu/Vishal Chandrashekhar - Oh Sita Hey Rama.flac
+290:Telugu/Vishal Chandrashekhar - Kaanunna Kalyanam.flac
+291:Telugu/Vishal Chandrashekhar - Oh Prema.flac
+292:Telugu/Thaman S - Kurchi Madathapetti (From  Guntur Kaaram ).flac
+293:Telugu/Kala Bhairava - Theme Of Kalki (From  Kalki 2898 AD ).flac
+294:Telugu/Swathi Reddy UK - Swathi Reddy.flac
+295:Telugu/Ram_Miriyala_Tillu_Anna_DJ_Pedithe_From__DJ_Tillu_.flac
+296:Telugu/Ram Miriyala - Ticket Eh Konakunda.flac
+297:Telugu/Kasarla Shyam - Tillu Square Title Song.flac
+298:Telugu/Ram Miriyala - Radhika.flac
+299:Telugu/Sreerama Chandra - Oh My Lily.flac
+300:Telugu/Manisarma - Naalo Nenena.flac
+301:Telugu/Anirudh Ravichander - Fear Song.flac
+302:Telugu/David Simon - Parugu Parugu.flac
+303:Telugu/Devi Sri Prasad - Glassmates.flac
+304:Telugu/Kaala Bhairava - Ayudha Pooja.flac
+305:Telugu/Nakash Aziz - Daavudi.flac
+306:Telugu/Shilpa Rao - Chuttamalle.flac
+307:Telugu/Kailash Kher - Prayathname.flac
+308:Telugu/Sudharshan Ashok - Prema Vennela.flac
+309:Telugu/Raghu Kunche - Ravanamma.flac
+310:Telugu/02 - Sooraj Santhosh, Prashanthini - Inkaa Edho.flac
+311:Telugu/03 - G.V. Prakash Kumar - Neeve Neeve.flac
+312:Telugu/05 - Rahul Nambiar - Pranama.flac
+313:Telugu/11 - Benny Dayal, Kalyani Menon - Kundanapu Bomma - Ye Maya Chesave.flac
+314:Telugu/12 - Chinmayi, Devan Ekambaram - Manasa.flac
+315:Telugu/14 - Vijay Prakash, Suzanne D'Mello, Blaaze - Ee Hrudayam (Hosanna).flac
+316:Telugu/16 - Karthik, Shreya Ghoshal - Vintunnava.flac
+317:Telugu/05 - Jassie Gift, Sunidhi Chouhan - Nadh Nadh.flac
+318:Telugu/06 - Revanth, Shreya Ghoshal - Chiranjeeva.flac
+319:Telugu/02 - Revanth, Shravana Bhargavi - Amba Dari.flac
+320:Telugu/04 Nammaku Nammaku.flac
+321:Telugu/03 - Karthik, Chitra Sivaraman - Ale Ale.flac
+322:Telugu/04 - Lucky Ali, Clinton, Plassi, Vasundhara Das - Sarigame.flac
+323:Telugu/01 - Karthik, Dimmi, Tippu - Girl Friend.flac
+324:Telugu/03 Kung - Fu Kumari.flac
+325:Telugu/04 Le Chalo.flac
+326:Telugu/05 Bruce Lee.flac
+327:Telugu/02 Riya.flac
+328:Telugu/02 Agni Skalana.flac
+329:Telugu/06 Gundusoodi.flac
+330:Telugu/01 A Vachhi B Pai Valli.flac
+331:Telugu/03 - K.M. Radhakrishnan, Shreya Ghoshal - Nuvvena.flac
+332:Telugu/01 - Love Elephantla.wav
+333:Telugu/02 - Nokia.wav
+334:Telugu/03 - Konda Kaki.wav
+335:Telugu/01 Saahore Baahubali.wav
+336:Telugu/02 Hamsa Naava.wav
+337:Telugu/03 Kannaa Nidurinchara.wav
+338:Telugu/04 Dandaalayya.wav
+339:Telugu/01 - Suchith Sureshan, Priya Hemesh - Bad Boy.flac
+340:Telugu/02 - Deepu, G. Sahithi - Nene Nani Ne.flac
+341:Telugu/03 - Deepu, Rahul Sipligunj, Sravana Bhargavi, Chaitra - Ga Eega.flac
+342:Telugu/04 - Vijay Prakash - Konchemu Konchemu.flac
+343:Telugu/02 Nuvvunte Naa Jathagaa.wav
+344:Telugu/04 Poolane Kunukeyamantaa.wav
+345:Telugu/05 - Neha Bhasin, DSP - Swing Zara.flac
+346:Telugu/01 - Divya Kumar - Ravana.flac
+347:Telugu/03 - Hemachandra - Nee Kallalona.flac
+348:Telugu/06 - Geetha Madhuri, Sagar - Pakka Local.flac
+349:Telugu/03 - Yazin Nazir, Neha Bhasin - Apple Beauty.flac
+350:Telugu/01 - Shankar Mahadean, Ranina Reddy - Pranamam.flac
+351:Telugu/02 - Raghu Dixit - Rock On Bro.flac
+352:Telugu/03 - Pileche - Karthik, Mani Sharma, Saindhavi.flac
+353:Telugu/01 - Sada Siva - K.G. Ranjith, Mani Sharma, Sravana Bhargavi.flac
+354:Telugu/06 Boss Memory Loss.flac
+355:Telugu/02 I Don_t Want Love.flac
+356:Telugu/03 Dhim Thana.flac
+357:Telugu/04 Gore Gore.flac
+358:Telugu/01 - Hemachandra Vedala, Antony Dasan - Rara Ravera.flac
+359:Telugu/02 - Haricharan Seshadri, Sinduri Vishal - Nuvvante Na Navvu.flac
+360:Telugu/03 - K.G. Ranjith - Krishnagadi Veera Prema Gadha.flac
+361:Telugu/02 - Dhaari Choodu.flac
+362:Telugu/03 - I Wanna Fly.flac
+363:Telugu/02 - Neeti Mohan & Mano - Monaa Monaa.flac
+364:Telugu/02 - Sadhana Sagram, Naresh Iyer, Krish, Haricharan - Manasa.flac
+365:Telugu/02 - DSP, Sharmila - Na Manasu Neelo.flac
+366:Telugu/01 - NTR - Follow Follow.flac
+367:Telugu/04 - Sooraj Santhosh - Love Me Again.flac
+368:Telugu/02 - Shreya Ghoshal, Naresh Iyer - Preminche Premava.flac
+369:Telugu/02 Prema Ane Picchi.flac
+370:Telugu/06 Nee Kanne Gunnai.flac
+371:Telugu/03 Singam Dance.flac
+372:Telugu/05 Vijay Prakash-Vanamali - Cheliya.flac
+373:Telugu/01 - Maate Vinadhuga - Sid Sriram.flac
+374:Telugu/12 Jum Jum Maya.flac
+375:Telugu/07 Dammare Damma (Vikramarkudu).flac
+376:Telugu/08 College Papala.flac
+377:Telugu/06 - Baba Sehgal, Priyadharshini - Ooll Olele....flac
+378:Telugu/02 - Sagar, Suchitra Karthik Kumar - Na Hrudhayam....flac
+379:Telugu/02 - Harish Raghavendra, Devan, V Prasanna - Nalona Pongenu.flac
+380:Telugu/04 - Naresh Iyer, Prasanthini - Monna Kanipinchaavu.flac
+381:Telugu/05 - Krish, SP Charan - O Shanthi Shanthi.flac
+382:Telugu/06 - Karthik, V Prasanna - Adhe Nannu.flac
+383:Telugu/01 - Krish, Benny Dayal, Bhargavi Pillai - Yedhane Koyyake.flac
+384:Telugu/02 - Rahul Sipligunj - Ranga Ranga Rangasthalaana.flac
+385:Telugu/03 - M.M. Manasi - Rangamma Mangamma.flac
+386:Telugu/04 - Shiva Naagulu - Aagatununtaava.flac
+387:Telugu/05 - Rela Kumar, Ganta Venkata Lakshmi - Jigelu Rani.flac
+388:Telugu/01 - Devi Sri Prasad - Yentha Sakkagunnaave.flac
+389:Telugu/02 - Siddarth Mahadevan, Rabbit Mac - Sweety.flac
+390:Telugu/04 - Dinesh Kanagaratnam, Mega - Gala Gala.flac
+391:Telugu/05 - Thaman SS, Shruti Hassan - Down Down.flac
+392:Telugu/06 - Usha Uthup, MM Mansi, MM Monisha - Race Gurram.flac
+393:Telugu/01 - Shreya Ghoshal, Rajul Nambiar, Naveen Madhav - Boochade Boochade.flac
+394:Telugu/03 - Simha, Divya, Ganga - Cinema Choopistha Mava.flac
+395:Telugu/06 - Paparayudu - Hemachandra_ Sathyam.flac
+396:Telugu/01 - Panjaa - Yuvan Shankar Raja.flac
+397:Telugu/02 - Ela Ela - Haricharan_ Shweta Pandit.flac
+398:Telugu/03 - Veyira Cheyyi - Saloni.flac
+399:Telugu/04 - Hemachandra, Sri Vardhini - Sri Ganga.flac
+400:Telugu/05 - Benny Dayal, Shravana Bhargavi - Barbi Bommaki.flac
+401:Telugu/06 - Sri Ramachandra - Gelupu Thalupule.flac
+402:Telugu/01 - Hemachandra, Shravana Bhargavi - Ale Baale.flac
+403:Telugu/02 - Karunya - Vayyarala.flac
+404:Telugu/06 - SP Balu - Nenusaitham Agni Nethram.flac
+405:Telugu/02 - Mallikharjuna Rao, Mahalakshmi - Manmadha Manmadha.flac
+406:Telugu/03 - Mano, Chitra - Gappu Chippu.flac
+407:Telugu/04 - Udit Narayan, Shreya Ghoshal - Vanochhenante.flac
+408:Telugu/05 - Hariharan, Chitra - Chinnaga Chinnaga.flac
+409:Telugu/01 - Shankar Mahadevan - Kodithe Kottali.flac
+410:Telugu/06 - Shankar Mahadevan - Parare Parare.flac
+411:Telugu/01 - Ranjith, Mahalakshmi - Go Go Gova.flac
+412:Telugu/06 - Sagar, MM Manasi - Jaaruko.flac
+413:Telugu/07 - Javed Ali - Vachchaadu.flac
+414:Telugu/01 - Raghu Dixit, Sooraj Santhosh - Chal Chalo Chalo.flac
+415:Telugu/02 - Sooraj Santhosh - One & Two & three.flac
+416:Telugu/03 - Yazin Nazir, 1080g - Seethakalam.flac
+417:Telugu/04 - DSP, Shravana Bhargavi - Super Machi.flac
+418:Telugu/05 - Vijay Prakash - Come To The Party.flac
+419:Telugu/03 - Sreeramachandra, Malavika - Ammammammammo.flac
+420:Telugu/04 - Haricharan - Na Prema Kadhaku.flac
+421:Telugu/02 - Hemachandra - Marumallela Vaana.flac
+422:Telugu/02 - Heachandra, Saindhavi - Prema Desham.flac
+423:Telugu/03 - Ranjith, Chinmayi - Mathileka Pichiga.flac
+424:Telugu/05 - Javed Ali, Suchitra - Surro Surra.flac
+425:Telugu/03 - S. Janaki, Deepu - Amma Amma.flac
+426:Telugu/04 - Hemachandra - Ori Devuda.flac
+427:Telugu/05 - Revanth - Luckkanna Mate Nillu.flac
+428:Telugu/06 - Revanth - Nippulanti Nirudyogi.flac
+429:Telugu/01 - Hemachandra - Chudandi Saaru.flac
+430:Telugu/02 - Dhanunjay - Po Pove Yekantham.flac
+431:Telugu/05 - Sukhwinder Singh, Sahithi - Singareni Undhi.flac
+432:Telugu/01 - Deepu, Chorus - Racha.flac
+433:Telugu/02 - Rahul Nambiar, Chaitra - Vaana Vaana.flac
+434:Telugu/03 - Tippu, Geetha Madhuri - Dillaku Dillaku.flac
+435:Telugu/04 - Hemachandra - Oka Paadham.flac
+436:Telugu/01 - Deepak, Rude & Ak - Life Is Beautiful.flac
+437:Telugu/03 - Thaman SS - Ye Pilla Pilla.flac
+438:Telugu/04 - M.M.Manasi, Thaman SS - Chuda Sakkagunnave.flac
+439:Telugu/05 - Simha, Geetha Madhuri, Anjana - Pandaga Chesko.flac
+440:Telugu/03 - KK - Waiting For You.flac
+441:Telugu/04 - Shreya Ghoshal - Anukoledenadu.flac
+442:Telugu/05 - Yuvan Shankar Raja - Pavodhe Prema.flac
+443:Telugu/06 - Toshi, Priya - Seheri.flac
+444:Telugu/01 - Siddharth - Oy! Oy!.flac
+445:Telugu/02 - Karthik, Sunidhi Chauhan - Saradaga.flac
+446:Telugu/05 - Haricharan - Podhama.flac
+447:Telugu/06 - Geetha Madhuri - Door Number.flac
+448:Telugu/07 - Karthik - Epudu.flac
+449:Telugu/01 - Shankar Mahadevan - Baby Aagodhu.flac
+450:Telugu/02 - Karthik - Oka Life.flac
+451:Telugu/03 - Ranjith, Suchithra - Ayyo Ayyo.flac
+452:Telugu/04 - Vijay Prakash - Nuvvemichavo.flac
+453:Telugu/01 - Karthik, Sumangali - Niluvadhamu Ninu Epudaina.flac
+454:Telugu/02 - Tippu - Something Something.flac
+455:Telugu/03 - SP Balu - Ghal Ghal Ghal Ghal.flac
+456:Telugu/04 - Shankar Mahadevan - Chandrullo Unde Kundelu.flac
+457:Telugu/05 - Mallikharjun, Sagar - Paripoke Pitta.flac
+458:Telugu/07 - Jassie Gift, Kalpana - Adire Adire.flac
+459:Telugu/03 - Simbu, Geeta Madhuri - Mabbe Masakesindile.flac
+460:Telugu/05 - Javed Ali - Side Please.flac
+461:Telugu/01 - Sagar, Ranina Reddy - Next Enti.flac
+462:Telugu/02 - Naresh Iyer, Manisha Eerabathini - Arere Yekkada.flac
+463:Telugu/03 - Prudhvi Chandra - Distub Chesta Ninnu.flac
+464:Telugu/04 - Kapil, Sameera Bharadwaj - Champesave Nannu.flac
+465:Telugu/05 - Malavika - Yenniyello Yenniyello.flac
+466:Telugu/06 - Rahul Sipligunj, Mohana Bhogaraju - Iraga Iraga.flac
+467:Telugu/03 - Armaan Malik, Chaitra Ambadipudi - Beautiful Love.flac
+468:Telugu/04 - Arijit Singh, Ramya Behara - Maya.flac
+469:Telugu/02 - Karthik - Manase Guvvai.flac
+470:Telugu/02 - Krishna Chaitanya, Kranti, Aditya Siddharth & Sashi Kiran - Jill Jill Jinga.flac
+471:Telugu/03 - Naresh Iyer & Mickey J. Meyer - Happy Days Rock.flac
+472:Telugu/05 - Karthik - O My Friend.flac
+473:Telugu/06 - Ranjith & Sunitha Sarathy - Ye Cheekati.flac
+474:Telugu/07 - Harshika & Mickey J. Meyer - Happy Days.flac
+475:Telugu/01 - Karthik - Arey Rey.flac
+476:Telugu/01 MCA.flac
+477:Telugu/04 Yemaindho Teliyadu Naaku.flac
+478:Telugu/05 Yevandoi Nani Garu.flac
+479:Telugu/04 - Sagar - Baby You Gonna Miss Me.flac
+480:Telugu/01 - DSP, Ranina Reddy, Rita - Bang Bang Bangkok.flac
+481:Telugu/02 - Yazin Nizar - Meghalu Lekunna.flac
+482:Telugu/03 - Narendra - Love Cheyyala Voddha.flac
+483:Telugu/02 - SP Balu, Chorus - Uppongele Godavari.flac
+484:Telugu/03 - Unnikrishnan, KS Chitra - Manasavacha.flac
+485:Telugu/06 - Shreya Ghosal - Tippulu Tappalu.flac
+486:Telugu/04 - Srinivas - Ye Chilipi Kallalona.flac
+487:Telugu/06 - Harris Jayaraj - The Encounter.flac
+488:Telugu/01 - KK & Suchitra - Cheliya Cheliya.flac
+489:Telugu/02 - Tippu & Shalini Singh - Nanne Nanne.flac
+490:Telugu/04 - SP Balu - Voddura Sodhara (Dont Marry).flac
+491:Telugu/06 - Sagar, Ranina Reddy - Pimple Dimple.flac
+492:Telugu/01 - Suchith Sureshan - Freedom.flac
+493:Telugu/02 - Karthik, Shreya Ghoshal - Nee Jatha.flac
+494:Telugu/03 - Ranjith, Mamatha Sharma - Ayyo Paapam.flac
+495:Telugu/04 - KK - Cheliya.flac
+496:Telugu/05 - Raghu Dixit, Rita - Jaago.flac
+497:Telugu/06 - Simha, Geetha Madhuri, Priya Hemesh - Dhimma Thirige.flac
+498:Telugu/02 - Sagar, Suchitra - Jatha Kalise.flac
+499:Telugu/03 - Yazin Nizar, DSP - Charuseela.flac
+500:Telugu/04 - MLR Karthikeyan - Srimanthuda.flac
+501:Telugu/01 - Shankar Mahadevan, Divya, Darshan - Good Morning.flac
+502:Telugu/02 - KS Chitra, Venu - Chandamama.flac
+503:Telugu/03 - Mano, Chiranjeevi, Sreikanth - Jagadekaveerudiki.flac
+504:Telugu/04 - Adnan Sami, Gopika Poornima - Bhoogolamatha.flac
+505:Telugu/05 - Mamatha Mohandas, Naveen - Aakalesthe.flac
+506:Telugu/03 - Mano - Shankar Dada.flac
+507:Telugu/04 - Karthik, Malathi - Naa Pere.flac
+508:Telugu/05 - Chiranjeevi, K.K. - Chaila Chaila.flac
+509:Telugu/06 - Adnan Sami, Kalpana - Ye Jilla Ye Jilla.flac
+510:Telugu/07 - Manikya Vinayagam, Sumangali - Pattu Pattu.flac
+511:Telugu/02 - Devi Sri Prasad - Thellarindho Mava.flac
+512:Telugu/02 - Vijay Prakash, shreya Ghoshal - O Pilla Subhanalla.flac
+513:Telugu/05 Naa Pedavulu.flac
+514:Telugu/06 Om Namaste Bolo.flac
+515:Telugu/01 Get Ready.flac
+516:Telugu/02 Ayyo Ayyo danayya.flac
+517:Telugu/03 Tu Tu Tu.flac
+518:Telugu/04 Ninne Pelladukoni.flac
+519:Telugu/06 - Vijay Prakash, Neha Bhasin - Niharika.flac
+520:Telugu/07 - Mukesh, Suchitra - Daandiya India.flac
+521:Telugu/08 - Ujjayinee Roy - Oosaravelli.flac
+522:Telugu/01 - Devi Sri Prasad - Brathakaali.flac
+523:Telugu/02 - Adnan Sami - Nenante Naaku.flac
+524:Telugu/04 - Francois Castelleno - Love Ante Caring.flac
+525:Telugu/05 - Karthik - Em Cheppanu.flac
+526:Telugu/02 - Prudhvi Chandra - Crazy Feeling.flac
+527:Telugu/04 - Sagar - Sailaja Sailaja.flac
+528:Telugu/02 - Mika Singh - Yahoon Yahoon.flac
+529:Telugu/03 - Vijay Prakash, Anitha - Idhedho Baagundhe.flac
+530:Telugu/04 - Kailash Kher - Pandagalaa.flac
+531:Telugu/05 - Jaspreet Jasz, Suchitra - Barbie Girl.flac
+532:Telugu/07 - DSP, Geetha Madhuri - Darlingey.flac
+533:Telugu/01 - Chinna Ponnu - Mirchi.flac
+534:Telugu/05 - SP Balu, Chitra - Na Manasune....flac
+535:Telugu/06 - SP Charan - Nenu Nenuga....flac
+536:Telugu/01 - Venu, Sumangali - Gundello....flac
+537:Telugu/02 - Devi Sri Prasad - Andhamaina Bhamalu.flac
+538:Telugu/03 - Shaan - Cheliya Cheliya....flac
+539:Telugu/08 - Shankar Mahadevan, Gopika Poornima - Nuvvu Ready.flac
+540:Telugu/02 - Naveen Madhav, Priya Hemesh - A To Z.flac
+541:Telugu/03 - Sagar, Divya - O Manmadhuda.flac
+542:Telugu/04 - Vaddepalli Srinivas, Priya Hemesh - Yenthapani Chestiviro.flac
+543:Telugu/05 - Ujjayinee - Ghanana Ghanana.flac
+544:Telugu/06 - Rahul Nambiar, Andrea - Nenu Nee Raja.flac
+545:Telugu/01 - Lessle Lewis, Mamatha Mohandas - King.flac
+546:Telugu/05 - Sumangali - Nuvvu Nuvvu.flac
+547:Telugu/01 - Honey - Meme Indians.flac
+548:Telugu/02 - Chitra, Raquib - Aha Allari.flac
+549:Telugu/03 - Sree - Govinda Govinda.flac
+550:Telugu/01 - Suchit Sureshan, Priya Hemesh - Julai.flac
+551:Telugu/02 - Adnan Sami - O Madhu.flac
+552:Telugu/03 - Jassie Gift - Osey Osey.flac
+553:Telugu/04 - Tippu, Megha, Sricharan - Chakkani Bike Undhi.flac
+554:Telugu/05 - Sagar, Ranina Reddy - Mee Intiki Munhdu.flac
+555:Telugu/06 - Malgadi Subha, DSP, Srik - Pakado Pakado.flac
+556:Telugu/05 - Sagar, Geetha Madhuri - Top Lechipoddhi.flac
+557:Telugu/01 - Apache Indian, Sharmila - Run Run.flac
+558:Telugu/02 - Mano, Suchith Suresan, Ranina Reddy - Sankarabharanamtho.flac
+559:Telugu/03 - David Simon, Anitha - Violin Song.flac
+560:Telugu/03 - Prakash Raj, Ram Pothineni - Idea Cheppu Friendu.flac
+561:Telugu/01 - Alphons Joseph - My World Is Flying.flac
+562:Telugu/01 - Karthik - Oka Maaru Kalisina Andham....flac
+563:Telugu/03 - Harish Raghavendra, Bombay Jayashree - Hrudayam Yekkdunnadi....flac
+564:Telugu/04 - Vaddepalli Srinivas, Pavan Kalyan - Pilla Nuvvu Leni Jeevitham.flac
+565:Telugu/05 - Karthik, Shwetha Mohan - Dil Se Dil Se.flac
+566:Telugu/06 - Mamata Sharma, Khushi Murali - Kevvu Keka.flac
+567:Telugu/01 - Baba Sehgal, Naveen Madhav - Dekho Dekho Gabbar singh.flac
+568:Telugu/02 - Shankar Mahadevan, Gopika Poornima - Akasam Ammayaithe.flac
+569:Telugu/03 - Kota Srinivasarao, Chorus - Mandhubabulam.flac
+570:Telugu/04 - Shankar Mahadevan - Bapu Gari Bommo.flac
+571:Telugu/05 - Narendra, David Simon - Kirraaku.flac
+572:Telugu/06 - David Simon, Malgadi Shubha - Time To Party.flac
+573:Telugu/01 - Vijay Prakesh, M.L.R.Karthikeyan - Aaradugula Bullet.flac
+574:Telugu/02 - Devi Sri Prasad - Ninnu Chudaganne.flac
+575:Telugu/03 - Palakkad Shreeram, Rita - Deva Devam.flac
+576:Telugu/02 Gudilo Badilo.flac
+577:Telugu/03 Mecchuko.flac
+578:Telugu/04 Seeti Maar.flac
+579:Telugu/05 Box Baddhalai Poye.flac
+580:Telugu/01 DJ.flac
+581:Telugu/02 Hello Hello Laila.flac
+582:Telugu/03 Telugu Bengali.flac
+583:Telugu/04 Godava Godava.flac
+584:Telugu/05 Diwali Deepanni.flac
+585:Telugu/07 Hey Pilla Pilla.flac
+586:Telugu/01 Bhoome Gundramga.flac
+587:Telugu/11 - Ranjith & Kalpana - Indurudu.flac
+588:Telugu/07 - Mano & Ravi Varma - Mass.flac
+589:Telugu/09 - Karthik - Vaalu Kalla Vayyari.flac
+590:Telugu/10 - Udit Narayan & Sumangali - Naatho Vasthava.flac
+591:Telugu/03 - Sagar & Malathi - Jabilammavo.flac
+592:Telugu/04 - Karthik & Sumangali - Va Va Va Re Va.flac
+593:Telugu/05 - Devi Sri Prasad - May Ilu May Ilu.flac
+594:Telugu/01 - Murali & Srilekha Parthasarathy - Bunny Bunny.flac
+595:Telugu/02 - Tippu - Maaro Maaro.flac
+596:Telugu/06 - Sagar, Sumangali - Nammaka Thappani.flac
+597:Telugu/07 - Siddharth - Appudo Ippudo.flac
+598:Telugu/01 - Ranjith, Andrea - We Have A Romeo.flac
+599:Telugu/02 - Jeans Srinivas, Gopika Poornima - Bommani Geesthe.flac
+600:Telugu/03 - Devi Sri Prasad - Kaani Ippudu.flac
+601:Telugu/05 - Murali, Navin, Priya Prakash - Laloo Darwaja.flac
+602:Telugu/02 - Reeta - Ellora Shilpaanni.flac
+603:Telugu/04 - Hemachandra, Malavika - Bommaalee.flac
+604:Telugu/06 - Ranjith, Naveen - My Name is Billa.flac
+605:Telugu/01_-_Bharat_Ane_Nenu.flac
+606:Telugu/03_-_Vachchadaiyo_Saamy.flac
+607:Telugu/04_-_Idi_Kalala_Unnadhe.flac
+608:Telugu/05_-_O_Vasumathi.flac
+609:Telugu/02 Yemaindho.flac
+610:Telugu/03 Lucky Lucky.flac
+611:Telugu/05 _Pathikella Chinnadi_.flac
+612:Telugu/01 _Kajal Chellivaa_.flac
+613:Telugu/04 Banthi Poola Janaki.flac
+614:Telugu/06 Rangoli Rangoli.flac
+615:Telugu/01 Sairo Sairo.flac
+616:Telugu/02 Diamond Girl.flac
+617:Telugu/03 Baadshah.flac
+618:Telugu/01 - Chakri - Chennai Chadrama.flac
+619:Telugu/03 - Chakri - Neeve Neeve.flac
+620:Telugu/02 - Karthik, harini - Neeli neeli.flac
+621:Telugu/03 - Devi Sri Prasad, Simha - Whatsup Antu.flac
+622:Telugu/04 - Sooraj Santosh, Ranina Reddy - Labbar Bomma.flac
+623:Telugu/05 - Jaspreet Jasz, Sarmila - Oho Bujji Jonda.flac
+624:Telugu/06 - Simha, Priya Hemesh - Alludu Seenu.flac
+625:Telugu/01 - Javed Ali, Suchitra - Ori Devudo.flac
+626:Telugu/08 - M.M. Keeravani, Nikitha Nigam - Dheera Dheera.flac
+627:Telugu/09 - M.M. Keeravani - Rolling Titles Music.flac
+628:Telugu/10 - Daler Mehendi, Geetha Madhuri - Jorsey.flac
+629:Telugu/11 - Deepu, Geetha Madhuri - Nakosam Nuvu.flac
+630:Telugu/12 - Anooj Gurwara, Reeta - Panchadara Bomma.flac
+631:Telugu/01 - Karunya, Ranina Reddy, Surendra Krishna, Kedaranath Parimi - Ola Olaala Ala Chusthene.flac
+632:Telugu/02 - Naresh Iyer, Nadeesha, Yuvi Jackie - Nenu Nuvvantnu.flac
+633:Telugu/03 - Vijay Prakash, Devan, Dr. Burn - Hello Rammante.flac
+634:Telugu/04 - Karthik - Chilipiga.flac
+635:Telugu/05 - Benny - O'range.flac
+636:Telugu/06 - Shahil Hada, Chinmayi - Rooba Rooba.flac
+637:Telugu/04 - Divya Kumar, Bhargavi, Uma Neha, Mohana - Akkineni..Akkineni....flac
+638:Telugu/02 - Rahul Pandey, Anup Rubens & Chorus - Hey Akhil....flac
+639:Telugu/Revanth - Telisiney Na Nuvvey.flac
+640:Telugu/04. Simha - Mama O....flac
+641:Telugu/3. Anudeep, Lipsika - E Velalona….flac
+642:Telugu/2. Shekar Chandra - Pilli Kalla Papa….flac
+643:Telugu/1. Dhinker - Ye Kshanam….flac
+644:Telugu/6. Ramya Behara - Tholi Tholi….flac
+645:Telugu/5. Lucky Raj - Vellake….flac
+646:Telugu/Haricharan - Yemito.flac
+647:Telugu/Ranjith - Vennante.flac
+648:Telugu/06. Gallo Thelina.flac
+649:Telugu/07. Chalore Chalore (Telugu).flac
+650:Telugu/01. Jalsa Jalsa.flac
+651:Telugu/02. My Heart.flac
+652:Telugu/03. You & I.flac
+653:Telugu/05. Jennifer Lopez.flac
+654:Telugu/04 - Sandeep Chowta, Nikitha Nigam - Love Me Love Me.flac
+655:Telugu/06 - Sandeep Chowta, Nikitha Nigam - Dhadak Dhadak.flac
+656:Telugu/02 - Sandeep Chowta, Shruti Patak - Soodu Soode.flac
+657:Telugu/05 - Udit Narayan - Muddulaata.flac
+658:Telugu/06 - Tippu, Gopika Poornima - Kakinada Kaajaa.flac
+659:Telugu/01 - Shankar Mahadevan - Aata.flac
+660:Telugu/02 - Karthik, KS Chitra - Hoyna.flac
+661:Telugu/04 - Siddharth, Sumangali - Ninnu Choostunte.flac
+662:Telugu/11 - Tippu, Usha - Langa Voni.flac
+663:Telugu/07 - K.S. Chitra, Raqeeb Alam - Nuvvosthanante.flac
+664:Telugu/08 - S.P. Charan, Sumangali - Mellaga.flac
+665:Telugu/09 - Karthik, Shreya Ghoshal - Kopama.flac
+666:Telugu/10 - Adnan Sami, Suneetha Rao - Nizam Pori.flac
+667:Telugu/04 - Shaan, Premji - You Rock My World.flac
+668:Telugu/05 - Tippu - Thakadhimithom.flac
+669:Telugu/06 - Ravi Varma - O My Brotheru.flac
+670:Telugu/01 - K.K. - Feel My Love.flac
+671:Telugu/03 - Sagar, Sumangali - Nuvvunte.flac
+672:Telugu/07 - Jeans Srinivas, Srilekha, Parthasarathy - Hrudayam Anu.flac
+673:Telugu/02 - Tippu, Sumangali - Choododdhe Nanu Choododdhe.flac
+674:Telugu/05 - Gopika Poornima - Hrudayam Anu.flac
+675:Telugu/05 Yellipoke Shyamala.flac
+676:Telugu/03 Anasuya Kosam.flac
+677:Telugu/02 Rang De.flac
+678:Telugu/06 - Benny Dayal, Sathyaprakash, Nivas, Deepak - Kaalam Naa Preyasile.flac
+679:Telugu/01 - Hriday Gattani, Chinmayi Sripada - Prema Swaramulalo.flac
+680:Telugu/02 - Sid Sriram, Sanah Moidutty, Jonita Gandhi - Manasauke.flac
+681:Telugu/02 Mutyala Dhaarani.flac
+682:Telugu/03 Yellae Lama.flac
+683:Telugu/04 Amma Amma.flac
+684:Telugu/04 - Karthik - Kallu Moosi Yochisthe.flac
+685:Telugu/05 - Benny Dayal, Kavita Mohan, Jayaram Ranjith, Desmond. F (Rap) - Vegam.. Vegam.flac
+686:Telugu/07 - Siddharth - Maa Daddy Pockets.flac
+687:Telugu/01 - Karthik - Oh.. Oh.. Oh.. My Friend.flac
+688:Telugu/03 - Siddharth, Sruthi Hasan - Sri Chaitanya.flac
+689:Telugu/01 - Anurag Kulkarni - Singles Anthem.flac
+690:Telugu/04 - Dhananjay, Amala Chebolu - Watta Beauty.flac
+691:Telugu/Sagar - Bus Stande Bus Stande.flac
+692:Telugu/Sagar - Full Kick.flac
+693:Telugu/Devi Sri Prasad - Atta Sudake.flac
+694:Telugu/Nakash Aziz - Hilesso Hilessa.flac
+695:Telugu/Javed Ali - Bujji Thalli.flac
+696:Telugu/Devi Sri Prasad - My Love Is Gone.flac
+697:Telugu/Devi Sri Prasad - Karige Loga.flac
+698:Telugu/Devi Sri Prasad - Ringa Ringa.flac
+699:Telugu/Devi Sri Prasad - Baby He Loves You.flac
+700:Telugu/Devi Sri Prasad - Uppenantha.flac
+701:Telugu/Devi Sri Prasad - Mr. Perfect.flac
+702:Telugu/Ravi Basrur - Mayhem At Mahara.flac
+703:Telugu/01 - Daakko Daakko Meka.flac
+704:Telugu/02 - Srivalli.flac
+705:Telugu/03 - Oo Antava Oo Oo Antava.flac
+706:Telugu/05 - Eyy Bidda Idhi Naa Adda.flac
+707:Telugu/01_-_Thikka.flac
+708:Telugu/01_-_Vaaram_-_First_Look_Somavaaram.flac
+709:Telugu/05_-_Miami_-_Ma_Ma_Ma_Ma_Mia.flac
+710:Telugu/01 - Rahul Nambiar - Subramanyam For Sale....flac
+711:Telugu/02 - Aishwarya Majmudar, Aditya - I'm In Love....flac
+712:Telugu/03 - Krishna Chaitanya, Ramya Behara - Aakasam Thassadiyya....flac
+713:Telugu/04 - Mano, Ramya Behara - Guvva Gorinkatho...[Remix - Dinesh].flac
+714:Telugu/04 Andamaina Lokam .flac
+715:Telugu/03 I Love You Too .flac
+716:Telugu/02 - Rakaasi Rakaasi - Jr. NTR.flac
+717:Telugu/04 - Sandeep Bhowmik, Ganga, M.M. Keeravani - Manmadhude.flac
+718:Telugu/06 - K S Chitra, Vijay Prakash - Nuvve Nuvve....flac
+719:Telugu/05 - K K - Manasantha....flac
+720:Telugu/04 - Anuj, Anjana Sowmya - Listen To My Heart....flac
+721:Telugu/02 - Vijay Prakash - Chirunavve....flac
+722:Telugu/01 Arjith Singh - Kanulanu Thake.flac
+723:Telugu/02 Shreya Ghoshal, Ashwin, Hari - Chini Chini Asalu.flac
+724:Telugu/06 Haricharan - Idi Prema Prema.flac
+725:Telugu/04 Bharath - Kanipenchina Ma Ammake.flac
+726:Telugu/06 Parugulu Thiyyi.flac
+727:Telugu/05 Raaye Raaye.flac
+728:Telugu/04 Telugammayi.flac
+729:Telugu/03 Udyogam Oodipoyindi.flac
+730:Telugu/02 Ammayi Kitiki Pakkana.flac
+731:Telugu/04 - Chitti Nadumune - Mallikarjun, Premji.flac
+732:Telugu/05 - Emantaro - S. P. B. Charan, Harini.flac
+733:Telugu/06 - Killi Killi - Mallikarjun.flac
+734:Telugu/01 - Le Le Le Le - KK.flac
+735:Telugu/02 - Chiguraku Chatu - S. P. B. Charan, Sujatha.flac
+736:Telugu/04. Inka Cheppaale.flac
+737:Telugu/05. Mari Antaga.flac
+738:Telugu/06 - Hey Naayak - Shreya Ghoshal, Naveen Madhav.wav
+739:Telugu/05 - Nellorae - Jaspreet Jasz, Suchitra.wav
+740:Telugu/04 - Okka Choopukae - Vijay Prakash, Bindu Mahima.wav
+741:Telugu/03 - Subhalekha Rasukunna - Haricharan, Shreya Ghoshal.wav
+742:Telugu/02 - Kathi Lanti Pilla - Thaman S., Shefali Alvares.wav
+743:Telugu/11 - S P Balasubrahmanyam, Chorus - Manasuna Unnadi....flac
+744:Telugu/07 - K S Chitra, Chorus - Manasuna Unnadi....flac
+745:Telugu/01 - Kedigadu - Sunidhi Chauhan.wav
+746:Telugu/01 Aakasa Ganga.flac
+747:Telugu/02 Yeduta Nilichindi (Male).flac
+748:Telugu/02. Bus Stande Bus Stande.flac
+749:Telugu/04 - Piyush Kapoor - You ARe My Love.flac
+750:Telugu/03 - Suraj Santhosh, MM Manasi - O Sayonara Sayonara.flac
+751:Telugu/02 - Neha Bhasin - Aww Tuzo Mogh Kortha.flac
+752:Telugu/01 - Devi Sri Prasad - Who Are You.flac
+753:Telugu/04. Gongoora Thota.flac
+754:Telugu/01 Chirunama Thana Chirunama.flac
+755:Telugu/02 Vandha Speedulo.flac
+756:Telugu/04 Masthundhi Life.flac
+757:Telugu/01 Infatuation.flac
+758:Telugu/02 Bandamekkado.flac
+759:Telugu/04 Diyalo Diyala.flac
+760:Telugu/05 Dhooram Dhooram.flac
+761:Telugu/07 A Square B Square (Male Version).flac
+762:Telugu/08 Aho Balu.flac
+763:Telugu/01 Chal Chal.flac
+764:Telugu/02 Nammavemo.flac
+765:Telugu/03 Parugu.flac
+766:Telugu/04 Manakannapodichey.flac
+767:Telugu/05 Hrudhayam.flac
+768:Telugu/01. Yamaho Yama.flac
+769:Telugu/02. Love U Raa.flac
+770:Telugu/03. Endhuko Pichhi.flac
+771:Telugu/04. Chamka Chamka.flac
+772:Telugu/05. Maro Maro.flac
+773:Telugu/07. Ivala.flac
+774:Telugu/06 Businessman Theme.flac
+775:Telugu/05 Bad Boys.flac
+776:Telugu/03 Pilla Chao.flac
+777:Telugu/02 Sir Osthara.flac
+778:Telugu/01 Mumbai.flac
+779:Telugu/01. Shiva Shambo (Thodasa Pyar).flac
+780:Telugu/02. Chandrakala.flac
+781:Telugu/03. Pilla Navalla Kadu.flac
+782:Telugu/04. Chary (Where Is The Panchakattu).flac
+783:Telugu/06. Assalaam Valekum (Adurs).flac
+784:Telugu/05 - Vellipomaake.wav
+785:Telugu/04 - Taanu Nenu.wav
+786:Telugu/03 - Chakori.wav
+787:Telugu/02 - Kannula Munde.wav
+788:Telugu/01 - Shokilla.wav
+789:Telugu/02 - Shreya Ghoshal - Nuvvemaya Chesavo....flac
+790:Telugu/03 - Udit Narayan, Sujatha - Cheppave Chirugali....flac
+791:Telugu/06 - Malikarjun - Sashasam....flac
+792:Telugu/01 - Tippu, Harini - Unnamata Cheppanivu....flac
+793:Telugu/02 - Shankar Mahadevan, Chorus - O Navvu Chalu....flac
+794:Telugu/03 - S P Balasubramanyam, Chorus - Aakasham Digivachi....flac
+795:Telugu/04 - K S Chitra, Sriram Prabhu - Naa Chupe Ninu....flac
+796:Telugu/05 - S P Balasubramanyam - O Priyatama....flac
+797:Telugu/06 - Kumar Sanu, K S Chitra - Okkasari Cheppaleva....flac
+798:Telugu/01 - Anup Rubens, Nithin, Thagubothu Ramesh, Murali - Lachhamma....flac
+799:Telugu/02 - Adnan Sami, Nithya Menon - Oh Priya Priya....flac
+800:Telugu/03 - Hariharan, Saindhavi - Suitga Choodaku....flac
+801:Telugu/04 - Raj Hasan, Anup Rubens, Shravani - Chinnadana Neekosam....flac
+802:Telugu/05 - Pradeep Vijay, Kalyani Nair - Edho Edho....flac
+803:Telugu/04 - Sandeep, Usha, Chorus - Naa Gundelo....flac
+804:Telugu/03 - Charan, Usha, Chorus - Priyatama....flac
+805:Telugu/03 - Notanki... - Ravi Teja, M.M.Manasi.flac
+806:Telugu/04 - Champesindhe... - Karthik.flac
+807:Telugu/05 - Nuvvu Nenu... - Sooraj Santosh, Malavika.flac
 playlist_end

@@ -33,6 +33,7 @@ hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Ice")
 
 -- My Custom Bindings
 hl.unbind("SUPER + P")
+hl.unbind("SUPER + SHIFT + B")
 hl.unbind("SUPER + W")
 hl.unbind("SUPER + SHIFT + RETURN")
 hl.unbind("SUPER + SHIFT + C")
@@ -42,13 +43,19 @@ o.bind("SUPER + Q", "Close window", hl.dsp.window.close())
 o.bind("SUPER + ALT + P", "Pseudo window", hl.dsp.window.pseudo())
 o.bind("SUPER + B", "Browser", { omarchy = "browser" })
 o.bind("SUPER + Z", "Zed Editor", "zed")
-o.bind("SUPER + CTRL + C", "Clipboard manager", "omarchy-shell shell toggle omarchy.clipboard")
+o.bind("SUPER + SHIFT + C", "Clipboard manager", "omarchy-shell shell toggle omarchy.clipboard")
 o.bind("SUPER + X", "Logout Menu", "omarchy-menu toggle system")
 o.bind("SUPER + E", "Files", "Thunar")
 o.bind("SUPER + M", "Files", "foot -e rmpc")
 o.bind("SUPER + ALT + DOWN", "Toggle Mpd", "mpc toggle")
 o.bind("SUPER + ALT + RIGHT", "Mpd Next Track", "mpc next")
 o.bind("SUPER + ALT + LEFT", "Mpd Previous Track", "mpc prev")
+o.bind("SUPER + CTRL + DOWN", "Toggle Mpd", "playerctl play-pause")
+o.bind("SUPER + CTRL + RIGHT", "Mpd Next Track", "playerctl next")
+o.bind("SUPER + CTRL + LEFT", "Mpd Previous Track", "playerctl previous")
+
+o.bind("SUPER + SHIFT + B", "Brave Origin Browser", "brave-origin")
+o.bind("SUPER + V", "Visual Studio Code", "code")
 
 
 for workspace = 1, 10 do
