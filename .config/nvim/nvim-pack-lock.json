@@ -15,6 +15,10 @@
       "src": "https://github.com/saghen/blink.cmp",
       "version": "1.0.0 - 2.0.0"
     },
+    "catppuccin": {
+      "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+      "src": "https://github.com/catppuccin/nvim"
+    },
     "coc.nvim": {
       "rev": "d9b0324a3dd64e10b5fd0a136cdbb21f484b2e70",
       "src": "https://github.com/neoclide/coc.nvim"
